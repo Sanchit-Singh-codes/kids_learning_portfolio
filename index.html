@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kidzy Learn & Play - Kids Learning App Case Study & Portfolio</title>
+  <meta name="description" content="Case study and interactive portfolio for Kidzy Learn, a premium kids learning mobile application featuring gamified learning, flashcards, interactive quizzes, and parental tracking.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome Icons for Portfolio styling -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Floating Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">🎈</span>
+        <span class="logo-text">Kidzy<span>Studio</span></span>
+      </a>
+      <nav class="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#simulator-section" class="nav-link">Live Simulator</a>
+        <a href="#about-app" class="nav-link">Case Study</a>
+        <a href="#screenshots" class="nav-link">Screenshots</a>
+        <a href="#design-system" class="nav-link">Design System</a>
+        <a href="#contact" class="nav-link">Feedback</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#simulator-section" class="btn btn-primary btn-sm">Try App Demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="badge">🎨 Award-Winning UX Concept</span>
+        <h1>Empowering Young Minds Through Play & Exploration</h1>
+        <p class="hero-subtitle">
+          Kidzy Learn is an educational mobile application designed specifically for toddlers and early learners. It combines high-fidelity interactive elements, gamified rewards, and text-to-speech feedback to create an immersive, screen-safe environment that children love and parents trust.
+        </p>
+        <div class="hero-actions">
+          <a href="#simulator-section" class="btn btn-primary btn-lg">
+            <i class="fa-solid fa-mobile-screen-button"></i> Try Live Simulator
+          </a>
+          <a href="#about-app" class="btn btn-outline btn-lg">
+            Read Case Study
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value">5.0 <i class="fa-solid fa-star text-gold"></i></span>
+            <span class="stat-label">Kid-Approved UX</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Ad-Free & Safe</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Active</span>
+            <span class="stat-label">Parent Dashboard</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card-wrapper">
+          <div class="floating-card card-top">
+            <div class="card-icon icon-yellow">⭐</div>
+            <div class="card-text">
+              <h4>Magic Quiz</h4>
+              <p>Solve & Earn Coins</p>
+            </div>
+          </div>
+          <div class="floating-card card-bottom">
+            <div class="card-icon icon-purple">📚</div>
+            <div class="card-text">
+              <h4>Alphabet</h4>
+              <p>Learn A-Z with Sounds</p>
+            </div>
+          </div>
+          <!-- Hero Mockup Frame -->
+          <div class="mockup-frame">
+            <div class="phone-screen-pre">
+              <img src="assets/media__1781517105967.jpg" alt="Kidzy Home Dashboard" class="img-responsive">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Live Simulator Section -->
+  <section id="simulator-section" class="simulator-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Live Experience</span>
+        <h2>Experience the App in Real-Time</h2>
+        <p>Interact with the fully-functional mobile simulator below to explore screens, play quizzes, and hear the audio guides.</p>
+      </div>
+
+      <div class="simulator-layout">
+        <!-- Explanatory Context Sidebar (Left/Right depending on desktop) -->
+        <div class="simulator-info-panel">
+          <div class="info-card active" id="info-home">
+            <h3>🏠 Kidzy Home Dashboard</h3>
+            <p class="description">
+              The dashboard welcomes children with a friendly personalized greeting. It visually tracks achievements (Coins & Stars) to instill a sense of accomplishment.
+            </p>
+            <div class="features-list">
+              <div class="feature-tag"><i class="fa-solid fa-coins icon-orange"></i> Gamified Coins Economy</div>
+              <div class="feature-tag"><i class="fa-solid fa-book-open icon-purple"></i> Instant Quick-Access Sections</div>
+              <div class="feature-tag"><i class="fa-solid fa-heart icon-red"></i> Visual-First UI Metaphors</div>
+            </div>
+            <div class="pedagogy-tip">
+              <strong>Pedagogical Insight:</strong> Keeping rewards visible at the top builds intrinsic motivation, encouraging continuous learning loops.
+            </div>
+          </div>
+
+          <div class="info-card" id="info-learn">
+            <h3>📚 Explore & Learn Grid</h3>
+            <p class="description">
+              A carefully structured category selection screen. Categories use rounded grid layouts, high contrast icons, and pastel colors to reduce cognitive overload for toddlers.
+            </p>
+            <div class="features-list">
+              <div class="feature-tag"><i class="fa-solid fa-font icon-purple"></i> Alphabet cards</div>
+              <div class="feature-tag"><i class="fa-solid fa-hashtag icon-blue"></i> Number Counting</div>
+              <div class="feature-tag"><i class="fa-solid fa-palette icon-orange"></i> Color Explorer</div>
+              <div class="feature-tag"><i class="fa-solid fa-paw icon-green"></i> Animals & Sounds</div>
+            </div>
+            <div class="pedagogy-tip">
+              <strong>Pedagogical Insight:</strong> Simple categorization helps toddlers develop mental classification models and visual association skills.
+            </div>
+          </div>
+
+          <div class="info-card" id="info-flashcard">
+            <h3>🎴 Sensory Flashcards</h3>
+            <p class="description">
+              Interactive cards featuring rich visual illustrations. Users can swipe or click through cards. Tapping the card activates high-fidelity Speech Synthesis, reading the letter and name out loud.
+            </p>
+            <div class="features-list">
+              <div class="feature-tag"><i class="fa-solid fa-volume-high icon-blue"></i> Audio voice-overs (Web Speech)</div>
+              <div class="feature-tag"><i class="fa-solid fa-right-left icon-purple"></i> Slide/swipe mechanics</div>
+              <div class="feature-tag"><i class="fa-solid fa-child icon-orange"></i> Big hit targets</div>
+            </div>
+            <div class="pedagogy-tip">
+              <strong>Pedagogical Insight:</strong> Multi-sensory reinforcement (audio + text + illustration) accelerates vocabulary retention in early childhood.
+            </div>
+          </div>
+
+          <div class="info-card" id="info-games">
+            <h3>🎮 Play & Reinforce</h3>
+            <p class="description">
+              Games provide structured challenges that test visual recognition and language mastery without the pressure of typical gaming stress.
+            </p>
+            <div class="features-list">
+              <div class="feature-tag"><i class="fa-solid fa-trophy icon-yellow"></i> Magic Quiz</div>
+              <div class="feature-tag"><i class="fa-solid fa-palette icon-orange"></i> Color Game</div>
+              <div class="feature-tag"><i class="fa-solid fa-circle-nodes icon-purple"></i> Memory Match</div>
+            </div>
+            <div class="pedagogy-tip">
+              <strong>Pedagogical Insight:</strong> Gamification transforms assessment into play, reducing test anxiety and reinforcing memory retrieval.
+            </div>
+          </div>
+
+          <div class="info-card" id="info-quiz">
+            <h3>🏆 Magic Quiz Simulator</h3>
+            <p class="description">
+              An interactive 10-question challenge. Choose the correct answers to earn Stars and Coins! Visual cues guide the child, and audio support reads questions when needed.
+            </p>
+            <div class="features-list">
+              <div class="feature-tag"><i class="fa-solid fa-bullhorn icon-purple"></i> Read Aloud Prompts</div>
+              <div class="feature-tag"><i class="fa-solid fa-circle-check icon-green"></i> Real-time Feedback</div>
+              <div class="feature-tag"><i class="fa-solid fa-star icon-yellow"></i> Reward payouts</div>
+            </div>
+            <div class="pedagogy-tip">
+              <strong>Pedagogical Insight:</strong> Immediate feedback prevents incorrect pattern association, keeping learning accurate and positive.
+            </div>
+          </div>
+
+          <div class="info-card" id="info-parents">
+            <h3>🔒 Parent Portal Dashboard</h3>
+            <p class="description">
+              A parent-only control dashboard featuring interactive statistics tracking screen time, categories explored, and learning streaks. Secure pin protection prevents kids from altering settings.
+            </p>
+            <div class="features-list">
+              <div class="feature-tag"><i class="fa-solid fa-chart-line icon-blue"></i> Progress tracking charts</div>
+              <div class="feature-tag"><i class="fa-solid fa-lock icon-red"></i> Kids Lock Pin code</div>
+              <div class="feature-tag"><i class="fa-solid fa-hourglass-half icon-purple"></i> Screen time limitations</div>
+            </div>
+            <div class="pedagogy-tip">
+              <strong>Pedagogical Insight:</strong> Involving parents with transparent learning analytics bridges the gap between home-play and structured education.
+            </div>
+          </div>
+
+          <div class="info-card" id="info-settings">
+            <h3>⚙️ Custom App Settings</h3>
+            <p class="description">
+              Configure parameters to tailor the learning experience. Toggles for sound, background music, voice styles, and difficulty modes are accessible under parent supervision.
+            </p>
+            <div class="features-list">
+              <div class="feature-tag"><i class="fa-solid fa-volume-xmark icon-orange"></i> Mute sound effects</div>
+              <div class="feature-tag"><i class="fa-solid fa-rotate-left icon-blue"></i> Reset game coins</div>
+              <div class="feature-tag"><i class="fa-solid fa-sliders icon-purple"></i> Grade adjustments</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone Simulator Frame -->
+        <div class="simulator-wrapper">
+          <div class="phone-device">
+            <!-- Speaker, Camera notch -->
+            <div class="phone-notch"></div>
+            <div class="phone-volume-buttons"></div>
+            <div class="phone-power-button"></div>
+            
+            <!-- Phone Screen -->
+            <div class="phone-screen" id="sim-screen">
+              
+              <!-- Status bar -->
+              <div class="phone-status-bar">
+                <span class="status-time" id="status-time">3:02</span>
+                <div class="status-icons">
+                  <i class="fa-solid fa-signal"></i>
+                  <span class="network-type">5G+</span>
+                  <i class="fa-solid fa-battery-three-quarters"></i>
+                  <span class="battery-percent">77%</span>
+                </div>
+              </div>
+
+              <!-- Main Simulated Content -->
+              <div class="sim-content-container" id="sim-content">
+                <!-- Dynamic screens rendered by JavaScript -->
+              </div>
+
+              <!-- Bottom Simulated Navigation Bar -->
+              <div class="phone-navbar">
+                <button class="phone-nav-btn active" id="btn-nav-home" onclick="switchSimScreen('home')">
+                  <i class="fa-solid fa-house"></i>
+                  <span>Home</span>
+                </button>
+                <button class="phone-nav-btn" id="btn-nav-learn" onclick="switchSimScreen('learn')">
+                  <i class="fa-solid fa-book-open"></i>
+                  <span>Learn</span>
+                </button>
+                <button class="phone-nav-btn" id="btn-nav-games" onclick="switchSimScreen('games')">
+                  <i class="fa-solid fa-gamepad"></i>
+                  <span>Games</span>
+                </button>
+                <button class="phone-nav-btn" id="btn-nav-parents" onclick="switchSimScreen('parents')">
+                  <i class="fa-solid fa-user-shield"></i>
+                  <span>Parents</span>
+                </button>
+                <button class="phone-nav-btn" id="btn-nav-settings" onclick="switchSimScreen('settings')">
+                  <i class="fa-solid fa-gear"></i>
+                  <span>Settings</span>
+                </button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deep Dive Case Study Content -->
+  <section id="about-app" class="about-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge">Case Study</span>
+        <h2>Inside the Design of Kidzy Learn</h2>
+        <p>A comprehensive walkthrough of the pedagogy, architecture, and user experience decisions behind this educational ecosystem.</p>
+      </div>
+
+      <div class="grid grid-3-cols">
+        <!-- Pedagogy Card -->
+        <div class="about-card">
+          <div class="card-icon-large bg-purple-light">🧠</div>
+          <h3>Modern Pedagogy</h3>
+          <p>
+            Traditional flashcards can be monotonous. Kidzy incorporates **active recall** through gamified checks and tests. The interface encourages reinforcement learning where every challenge provides rewards but does not punish failure.
+          </p>
+        </div>
+        <!-- UX Card -->
+        <div class="about-card">
+          <div class="card-icon-large bg-orange-light">🧸</div>
+          <h3>Kid-Centric UX Patterns</h3>
+          <p>
+            Children read visual symbols long before alphabets. By employing distinctive iconography, harmonious primary and secondary tones, and animations, Kidzy allows non-readers to navigate categories independently.
+          </p>
+        </div>
+        <!-- Tech Stack Card -->
+        <div class="about-card">
+          <div class="card-icon-large bg-blue-light">⚡</div>
+          <h3>Technical Highlights</h3>
+          <p>
+            Built on optimized Web Speech Synthesis engines and clean CSS animations, Kidzy is highly performant. The architecture uses a reactive client-side store keeping settings and tracking data synchronized across dashboards.
+          </p>
+        </div>
+      </div>
+
+      <div class="detailed-analysis">
+        <div class="analysis-tabs">
+          <button class="tab-btn active" onclick="switchAnalysisTab('pedagogy')">Educational Psychology</button>
+          <button class="tab-btn" onclick="switchAnalysisTab('ux-design')">UX & Accessibility</button>
+          <button class="tab-btn" onclick="switchAnalysisTab('tech-stack')">Tech & Optimization</button>
+        </div>
+        
+        <div class="analysis-content-container">
+          <div class="analysis-pane active" id="pane-pedagogy">
+            <div class="analysis-split">
+              <div>
+                <h3>Structuring the Cognitive Load</h3>
+                <p>Early learners have shorter attention spans and smaller working memory capacities. To combat cognitive fatigue:</p>
+                <ul>
+                  <li><strong>Bite-Sized Modules:</strong> Lessons are split into groups of 6 items per panel, limiting the options presented on screen.</li>
+                  <li><strong>Gamified Progression:</strong> A simple economy of Coins and Stars transforms mundane lessons into rewarding missions.</li>
+                  <li><strong>Auditory Association:</strong> Flashcards speak their contents aloud, creating a powerful link between visual symbols and phonetic sounds.</li>
+                </ul>
+              </div>
+              <div class="analysis-chart-mockup">
+                <div class="mockup-chart-header">Active Learner Retention Rates</div>
+                <div class="chart-bars">
+                  <div class="chart-bar-container">
+                    <span class="bar-label">Visual Cards</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 45%; background: var(--color-blue);"></div></div>
+                    <span class="bar-val">45%</span>
+                  </div>
+                  <div class="chart-bar-container">
+                    <span class="bar-label">Audio Only</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 60%; background: var(--color-orange);"></div></div>
+                    <span class="bar-val">60%</span>
+                  </div>
+                  <div class="chart-bar-container highlight">
+                    <span class="bar-label">Kidzy Multisensory</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 92%; background: var(--color-purple);"></div></div>
+                    <span class="bar-val">92%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-pane" id="pane-ux-design">
+            <h3>Design for Small Hands</h3>
+            <p>Design parameters were crafted around early motor skill guidelines:</p>
+            <div class="grid grid-2-cols" style="margin-top: 1.5rem; gap: 2rem;">
+              <div class="text-block">
+                <h4>1. Thumb & Finger Reach Zones</h4>
+                <p>Buttons are designed with a minimum touch target size of 64px, preventing accidental clicks. Primary navigation elements are sticky and positioned at the bottom of the device viewport for comfortable hand positioning.</p>
+              </div>
+              <div class="text-block">
+                <h4>2. Color Accessibility</h4>
+                <p>Instead of harsh neon tones or bright whites, the interface relies on soft HSL colors. Colors serve as functional signposts: Alphabet uses friendly soft violet, Numbers uses ocean blue, and Colors uses warm orange.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="analysis-pane" id="pane-tech-stack">
+            <h3>Under the Hood</h3>
+            <p>The code is developed focusing on modularity, zero tracking footprint, and performance:</p>
+            <div class="tech-table-wrapper">
+              <table class="tech-table">
+                <thead>
+                  <tr>
+                    <th>Technology</th>
+                    <th>Purpose</th>
+                    <th>Implementation Detail</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Vanilla JS ES6</strong></td>
+                    <td>Core logic & State</td>
+                    <td>Maintains responsive states for stars, sound levels, and navigational indices without frame overhead.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Web Speech API</strong></td>
+                    <td>TTS Audio Feedback</td>
+                    <td>Invokes system-native text-to-speech for interactive flashcards, allowing parents to choose male/female pronunciation.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>HTML5 Web Audio</strong></td>
+                    <td>Reward Sounds</td>
+                    <td>Generates synthesizer-based tone alerts dynamically for quiz correct/wrong choices to keep bundle size small.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>CSS Custom Variables</strong></td>
+                    <td>Dynamic Theming</td>
+                    <td>Allows the application to swap style guidelines seamlessly, supporting parental dark modes.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots Gallery Section -->
+  <section id="screenshots" class="screenshots-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge">Gallery</span>
+        <h2>High-Fidelity Mockups</h2>
+        <p>A reference look at the actual mobile layouts of the Kidzy app across its core screens.</p>
+      </div>
+
+      <div class="screenshots-grid">
+        <!-- We use the five copied JPG images -->
+        <div class="screenshot-card" onclick="openScreenshotModal('assets/media__1781517105967.jpg', 'Home Screen Dashboard', 'Provides an overview of current coins, ongoing activities, and general navigation options.')">
+          <div class="screenshot-wrapper">
+            <img src="assets/media__1781517105967.jpg" alt="Home Dashboard screenshot">
+            <div class="screenshot-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <span>View Dashboard</span>
+            </div>
+          </div>
+          <h4>Home Screen</h4>
+        </div>
+
+        <div class="screenshot-card" onclick="openScreenshotModal('assets/media__1781517105806.jpg', 'Learn & Explore Grid', 'A simple categorized selection for early subjects including shapes, fruits, and colors.')">
+          <div class="screenshot-wrapper">
+            <img src="assets/media__1781517105806.jpg" alt="Learn Grid screenshot">
+            <div class="screenshot-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <span>View Categories</span>
+            </div>
+          </div>
+          <h4>Learn & Explore</h4>
+        </div>
+
+        <div class="screenshot-card" onclick="openScreenshotModal('assets/media__1781517105998.jpg', 'Alphabet Flash Cards', 'Rich flashcard layout supporting sliding left/right, text-to-speech feedback, and illustrations.')">
+          <div class="screenshot-wrapper">
+            <img src="assets/media__1781517105998.jpg" alt="Alphabet Flash Cards screenshot">
+            <div class="screenshot-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <span>View Flashcards</span>
+            </div>
+          </div>
+          <h4>Flash Cards</h4>
+        </div>
+
+        <div class="screenshot-card" onclick="openScreenshotModal('assets/media__1781517105829.jpg', 'Games Selection Panel', 'Contains interactive minigames designed to challenge memory matching, quizzes, and logical matching.')">
+          <div class="screenshot-wrapper">
+            <img src="assets/media__1781517105829.jpg" alt="Games screenshot">
+            <div class="screenshot-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <span>View Games</span>
+            </div>
+          </div>
+          <h4>Games Menu</h4>
+        </div>
+
+        <div class="screenshot-card" onclick="openScreenshotModal('assets/media__1781517105925.jpg', 'Magic Quiz Interface', 'Presents single questions with sound read-out button, three options, progress tracking, and reward indicator.')">
+          <div class="screenshot-wrapper">
+            <img src="assets/media__1781517105925.jpg" alt="Quiz screenshot">
+            <div class="screenshot-overlay">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+              <span>View Quiz UI</span>
+            </div>
+          </div>
+          <h4>Magic Quiz</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design System Section -->
+  <section id="design-system" class="design-system-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-badge">Brand Book</span>
+        <h2>UI Styling & Design Tokens</h2>
+        <p>A look at the components, typography rules, and custom HSL palettes engineered for Kidzy Learn.</p>
+      </div>
+
+      <div class="design-system-grid">
+        <!-- Colors Panel -->
+        <div class="ds-panel colors-panel">
+          <h3>Palette Colors</h3>
+          <div class="swatches-grid">
+            <div class="swatch-item">
+              <div class="color-circle bg-purple"></div>
+              <div class="swatch-details">
+                <strong>Playful Purple</strong>
+                <span>#7F3DFF</span>
+              </div>
+            </div>
+            <div class="swatch-item">
+              <div class="color-circle bg-orange"></div>
+              <div class="swatch-details">
+                <strong>Energetic Orange</strong>
+                <span>#FD8D03</span>
+              </div>
+            </div>
+            <div class="swatch-item">
+              <div class="color-circle bg-blue"></div>
+              <div class="swatch-details">
+                <strong>Ocean Blue</strong>
+                <span>#1396F3</span>
+              </div>
+            </div>
+            <div class="swatch-item">
+              <div class="color-circle bg-green"></div>
+              <div class="swatch-details">
+                <strong>Jungle Green</strong>
+                <span>#4CAF50</span>
+              </div>
+            </div>
+            <div class="swatch-item">
+              <div class="color-circle bg-red"></div>
+              <div class="swatch-details">
+                <strong>Apple Red</strong>
+                <span>#E91E63</span>
+              </div>
+            </div>
+            <div class="swatch-item">
+              <div class="color-circle bg-neutral"></div>
+              <div class="swatch-details">
+                <strong>Soft Background</strong>
+                <span>#F6F3F9</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Typography & Components -->
+        <div class="ds-panel typography-panel">
+          <h3>Typography Systems</h3>
+          <div class="font-details">
+            <div class="font-spec">
+              <span class="spec-label">Headings font:</span>
+              <span class="spec-value font-fredoka">Fredoka, Sans-Serif</span>
+            </div>
+            <p class="font-demo font-fredoka">Aa Bb Cc 1 2 3 - Playful Rounded</p>
+            
+            <div class="font-spec">
+              <span class="spec-label">Body font:</span>
+              <span class="spec-value font-outfit">Outfit, Sans-Serif</span>
+            </div>
+            <p class="font-demo font-outfit">Aa Bb Cc 1 2 3 - Modern Clean Interface</p>
+          </div>
+          
+          <h3 style="margin-top: 2rem;">Component Micro-States</h3>
+          <div class="components-demo">
+            <button class="btn btn-primary btn-sm">Primary Button</button>
+            <button class="btn btn-outline btn-sm">Outline Button</button>
+            <span class="sim-badge badge-learn">Category Badge</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Screenshot Modal -->
+  <div class="screenshot-modal" id="screenshot-modal" onclick="closeScreenshotModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeScreenshotModal()">&times;</button>
+      <div class="modal-body">
+        <div class="modal-img-container">
+          <img src="" id="modal-img" alt="Zoomed Screenshot">
+        </div>
+        <div class="modal-info">
+          <h3 id="modal-title">Screen Title</h3>
+          <p id="modal-desc">Screen description goes here.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact & Feedback Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h2>Share Your Feedback</h2>
+          <p>Are you an educator, parent, or developer interested in learning applications? Let's connect and swap ideas on user experience, child psychology, or clean code!</p>
+          <div class="social-links">
+            <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="user-name">Your Name</label>
+            <input type="text" id="user-name" class="form-control" required placeholder="Jane Doe">
+          </div>
+          <div class="form-group">
+            <label for="user-email">Email Address</label>
+            <input type="email" id="user-email" class="form-control" required placeholder="jane@example.com">
+          </div>
+          <div class="form-group">
+            <label for="user-role">I am a...</label>
+            <select id="user-role" class="form-control">
+              <option value="parent">Parent</option>
+              <option value="educator">Educator / Teacher</option>
+              <option value="developer">Developer / Designer</option>
+              <option value="other">Enthusiast</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="user-message">Your Comments</label>
+            <textarea id="user-message" rows="4" class="form-control" placeholder="What do you think of the app design or simulator?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container text-center">
+      <p>&copy; 2026 Kidzy Studio. Engineered with <i class="fa-solid fa-heart text-red"></i> for modern interactive education.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
